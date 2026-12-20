@@ -62,13 +62,13 @@ Each MPI process writes spike times in milliseconds and neuron IDs to the output
 
 ### Network construction
 
-Use the saved network to preserve the study's connectivity and fitted contact weights. To construct a new network, the builder reads [pathway scales](network_builder/conn_props/edge_type.csv) in microsiemens and samples the contact weights. Regenerate triad assignments whenever node or edge identities change.
+Use the saved network for simulations with the connectivity and fitted synaptic weights used in the study. To generate additional network realizations, the builder samples contact weights using the fitted [pathway scales](network_builder/conn_props/edge_type.csv) in microsiemens. Regenerate triad assignments whenever node or edge identities change.
 
-The [validation notes](docs/validation.md) distinguish checks on the saved network from tests of the generator. Full-scale regeneration and equivalence of the resulting spike trains remain unverified. See also [interneuron configurations](docs/interneurons.md) and [synaptic calibration](optimization/synaptic/README.md).
+See [network construction and validation](docs/validation.md), [interneuron configurations](docs/interneurons.md) and [synaptic calibration](optimization/synaptic/README.md).
 
 ## Figures and tables
 
-Each guide identifies the inputs, commands and outputs for the corresponding analysis. Some panels use archived measurements, while others can be regenerated from simulations.
+The repository provides simulation code and archived data for reproducing the analyses in the manuscript. Each guide lists the required inputs, commands and outputs and identifies which panels support new simulations.
 
 | Main figure or table | Analysis |
 |---|---|

@@ -36,4 +36,15 @@ Choose a fresh directory. The fixture contains the reduced SONATA circuit, the r
 
 The input has 500 ms gray, 250 ms bright, 500 ms gray and 250 ms dark. Rates use the two 250 ms flash windows. The first stage disables recurrent weights and selects retinal drive. The second stage restores inhibition and scores new responses, with cached scores for repeated candidates. Candidate rates, selected gains, scores and the winner are saved under the output directory. Existing paper parameters are never updated by this command.
 
-Run python -m tests.calibration for the archived response test and python -m tests.calibration_cell components/mechanisms for a single extracted triad with synthetic spikes. The complete 2,340-cell search remains to be validated in the portable environment.
+## Calibration checks
+
+Run these checks from the repository root to test the archived responses and
+a single extracted triad driven by synthetic spikes.
+
+```bash
+python -m tests.calibration
+python -m tests.calibration_cell components/mechanisms
+```
+
+Validation in the portable environment covers the archived responses and
+the extracted triad, but excludes the full 2,340-cell parameter search.

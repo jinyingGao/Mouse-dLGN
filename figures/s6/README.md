@@ -6,11 +6,11 @@ Run from the repository root.
 python -m figures.s6.plot results/s6
 ```
 
-This renders 54 archived simulation traces and recomputes rebound counts.
-It does not rerun the current search or NEURON simulations. traces.npz
-contains paired time (ms) and voltage (mV) arrays for nine configurations.
+The script reconstructs S6 Fig. and recalculates rebound spike counts from
+54 archived voltage traces across nine neuronal configurations. Each trace
+in `traces.npz` pairs time (ms) with membrane voltage (mV).
 The X-like RC uses the corrected passive parameters (Ra 170 ohm cm,
-Cm 0.7 microfarads per square centimeter). protocol.json lists step
+Cm 0.7 microfarads per square centimeter). `protocol.json` lists step
 onsets and current amplitudes in nA for the threshold and twice-threshold
 traces and the target voltages and onsets for the rebound traces.
 

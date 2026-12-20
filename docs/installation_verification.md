@@ -47,6 +47,6 @@ On a headless worker with a stale forwarded DISPLAY, unset DISPLAY before
 starting NEURON. The simulator checks that NEURON and mpi4py agree on rank
 and process count before creating an output directory.
 
-The verified simulation scope is the extracted triad and the reduced
-dLGN network. Full-scale rebuilding and MPI simulation remain separate
-validation tasks.
+Both the extracted triad and the 75-cell dLGN network ran successfully
+on one and two MPI ranks. See [network validation](validation.md#validation-scope)
+for the checks performed on the full reference network.

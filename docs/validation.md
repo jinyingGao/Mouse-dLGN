@@ -67,6 +67,11 @@ On the reference topology, seed `20261118` reproduced the allocation of
 120,145 triads byte for byte. All three conductances per triad matched the
 archived MPI placement records.
 
-[Installation tests](installation_verification.md) also covered a 75-cell
-dLGN network on one and two ranks. Full-scale topology regeneration, a
-full-scale MPI rerun and spike-train equivalence remain unverified.
+## Validation scope
+
+We checked synaptic conductances and triad assignments on the full reference
+network. The [installation tests](installation_verification.md) assessed
+simulation on one and two MPI ranks using an extracted triad and a 75-cell
+dLGN network. These tests did not rebuild the full topology, rerun the
+full network with MPI or compare the resulting spike trains with the
+archived simulation outputs.
