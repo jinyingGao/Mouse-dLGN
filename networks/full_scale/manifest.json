@@ -1,0 +1,14 @@
+{
+  "triad_seed": 20261118,
+  "sha256": {
+    "lgn_nodes.h5": "ca842c87e995362fcec68aafa3e00e5486ecea0dad65a701e6eb4fe0445574e0",
+    "lgn_node_types.csv": "697183fac0fb09d32010400b703ff26671330005db1bae4787d7b2231d3e82e7",
+    "lgn_lgn_edges.h5": "a9d18588c01c3a00bc487dbc625ea012ac3dd8d4d54af9f495788bfbbb408fe4",
+    "lgn_lgn_edge_types.csv": "9a510435ef6f3746e76fe8b98b27520a9162e4b749f2d3d14efc6778c85bd01a",
+    "rgc_nodes.h5": "5cf1be6417ba2238ba64a3303e6713cbe9409eaf2e4d8412f60c8750b2b2b486",
+    "rgc_node_types.csv": "f17b9aa1b3071237dafa826fb3fdf588f2f1792497c76c3d6d288608de37ede6",
+    "rgc_lgn_edges.h5": "27d70c3ba9331002b84fddc9e43706126c4858c2b1b7d7964d114e970d4d35d2",
+    "rgc_lgn_edge_types.csv": "b8691400c7b8eaae8abf38d0cf0d131834a0e93e155441e44036af925acc70f9",
+    "approved_contact_allocation.csv": "dc7dc4cb9324c68133db693a2b9c6384c97d1e4d288e4857a0572b5143fa1c96"
+  }
+}

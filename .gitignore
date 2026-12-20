@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+.ruff_cache/
+*.so
+*.dll
+*.o
+x86_64/
+arm64/
+outputs/
+.env
+.venv/
+
+# ModelDB sources prepared locally
+/components/mechanisms/modfiles/Ican.mod
+/components/mechanisms/modfiles/SK_E2.mod
+/components/mechanisms/modfiles/TC_HH.mod
+/components/mechanisms/modfiles/TC_ITGHK_Des98.mod
+/components/mechanisms/modfiles/TC_Ih_Bud97.mod
+/components/mechanisms/modfiles/TC_Nap_Et2.mod
+/components/mechanisms/modfiles/TC_cadecay.mod
+/components/mechanisms/modfiles/TC_iA.mod
+/components/mechanisms/modfiles/TC_iL.mod
+/components/mechanisms/modfiles/iahp.mod
+/components/mechanisms/modfiles/it2.mod
+
+# Local natural-scene images and generated figures
+frames.npz
+/results/
+
+# Third-party source images and local simulation outputs
+/figures/s15/base_shapes.npz
+*.mat
+*.hoc
+*.ckpt
+*.pt

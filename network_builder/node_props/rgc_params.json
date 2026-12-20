@@ -1,0 +1,10 @@
+{
+    "relaycell": {
+      "probability": 0.28, "radius_min": 5.3, "radius_mean":6.5, "radius_max": 8.1, "ratio_min": 0.6,
+      "ratio_max": 1.4, "N_syn": [1,29],"relay_max_num":5,"combination_max_num":[6,10,36]
+    },
+    "interneuron": {
+      "probability": 0.1,"radius_min": 16.0, "radius_mean":21.64, "radius_max": 28.55, "ratio_min": 0.5,
+      "ratio_max": 1.5, "N_syn": [1,29],"relay_max_num":12,"combination_max_num":[12,89,160]
+    }
+  }

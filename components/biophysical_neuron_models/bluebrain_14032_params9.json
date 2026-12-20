@@ -1,0 +1,183 @@
+{
+  "passive": [
+    {
+      "ra": 170,
+      "cm": [
+        {
+          "section": "soma",
+          "cm": 0.7
+        },
+        {
+          "section": "axon",
+          "cm": 0.7
+        },
+        {
+          "section": "dend",
+          "cm": 0.7
+        }
+      ],
+      "e_pas": -79
+    }
+  ],
+  "conditions": [
+    {
+      "celsius": 34.0,
+      "erev": [
+        {
+          "section": "all",
+          "ena": 50.0,
+          "ek": -90.0
+        }
+      ],
+      "v_init": -64.0
+    }
+  ],
+  "genome": [
+    {
+      "section": "soma",
+      "name": "g_pas",
+      "value": 8.911393597532322e-06,
+      "mechanism": ""
+    },
+    {
+      "section": "dend",
+      "name": "g_pas",
+      "value": 9.999167940238059e-05,
+      "mechanism": ""
+    },
+    {
+      "section": "axon",
+      "name": "g_pas",
+      "value": 4.902907185970112e-05,
+      "mechanism": ""
+    },
+    {
+      "section": "soma",
+      "name": "pcabar_TC_iT_Des98",
+      "value": 6.324804304679574e-05,
+      "mechanism": "TC_iT_Des98"
+    },
+    {
+      "section": "dend",
+      "name": "pcabar_TC_iT_Des98",
+      "value": 7.191807236755829e-05,
+      "mechanism": "TC_iT_Des98"
+    },
+    {
+      "section": "soma",
+      "name": "gh_max_TC_ih_Bud97",
+      "value": 0.0007556242304561705,
+      "mechanism": "TC_ih_Bud97"
+    },
+    {
+      "section": "dend",
+      "name": "gh_max_TC_ih_Bud97",
+      "value": 0.00010671898944529583,
+      "mechanism": "TC_ih_Bud97"
+    },
+    {
+      "section": "soma",
+      "name": "gNap_Et2bar_TC_Nap_Et2",
+      "value": 2.0205420883198604e-05,
+      "mechanism": "TC_Nap_Et2"
+    },
+    {
+      "section": "dend",
+      "name": "gNap_Et2bar_TC_Nap_Et2",
+      "value": 6.405132610256977e-05,
+      "mechanism": "TC_Nap_Et2"
+    },
+    {
+      "section": "soma",
+      "name": "gk_max_TC_iA",
+      "value": 0.04571170470364031,
+      "mechanism": "TC_iA"
+    },
+    {
+      "section": "dend",
+      "name": "gk_max_TC_iA",
+      "value": 0.0021196744229373472,
+      "mechanism": "TC_iA"
+    },
+    {
+      "section": "soma",
+      "name": "gk_max_TC_HH",
+      "value": 0.004485337609581853,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "dend",
+      "name": "gk_max_TC_HH",
+      "value": 0.07140596495684015,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "axon",
+      "name": "gk_max_TC_HH",
+      "value": 0.23495346785517723,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "soma",
+      "name": "gna_max_TC_HH",
+      "value": 0.1720001412864851,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "dend",
+      "name": "gna_max_TC_HH",
+      "value": 0.03947720917484225,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "axon",
+      "name": "gna_max_TC_HH",
+      "value": 0.18424927101368935,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "soma",
+      "name": "pcabar_TC_iL",
+      "value": 0.0006854977230281671,
+      "mechanism": "TC_iL"
+    },
+    {
+      "section": "dend",
+      "name": "pcabar_TC_iL",
+      "value": 0.00010822538558829782,
+      "mechanism": "TC_iL"
+    },
+    {
+      "section": "soma",
+      "name": "gSK_E2bar_SK_E2",
+      "value": 0.00019275400943982073,
+      "mechanism": "SK_E2"
+    },
+    {
+      "section": "dend",
+      "name": "gSK_E2bar_SK_E2",
+      "value": 0.00035335742241281425,
+      "mechanism": "SK_E2"
+    },
+    {
+      "section": "soma",
+      "name": "gamma_TC_cad",
+      "value": 0.012858847999053746,
+      "mechanism": "TC_cad"
+    },
+    {
+      "section": "dend",
+      "name": "gamma_TC_cad",
+      "value": 0.006146601262618146,
+      "mechanism": "TC_cad"
+    }
+  ],
+  "fitting": [
+    {
+      "junction_potential": -14.0,
+      "sweeps": [
+        31
+      ]
+    }
+  ]
+}

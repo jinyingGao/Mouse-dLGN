@@ -1,0 +1,57 @@
+{
+  "target_simulator": "NEURON",
+  "components": {
+    "biophysical_neuron_models_dir": "components/biophysical_neuron_models",
+    "mechanisms_dir": "components/mechanisms",
+    "synaptic_models_dir": "components/synaptic_models",
+    "morphologies_dir": "components/morphologies"
+  },
+  "networks": {
+    "nodes": [
+      {
+        "nodes_file": "networks/full_scale/rgc_nodes.h5",
+        "node_types_file": "networks/full_scale/rgc_node_types.csv"
+      },
+      {
+        "nodes_file": "optimization/synaptic/fixture/lgn_nodes.h5",
+        "node_types_file": "optimization/synaptic/fixture/lgn_node_types.csv"
+      }
+    ],
+    "edges": [
+      {
+        "edges_file": "optimization/synaptic/fixture/rgc_lgn_edges.h5",
+        "edge_types_file": "optimization/synaptic/fixture/rgc_lgn_edge_types.csv"
+      },
+      {
+        "edges_file": "optimization/synaptic/fixture/lgn_lgn_edges.h5",
+        "edge_types_file": "optimization/synaptic/fixture/lgn_lgn_edge_types.csv"
+      }
+    ]
+  },
+  "run": {
+    "tstart": 0.0,
+    "tstop": 1500.0,
+    "dt": 0.1,
+    "dL": 20.0,
+    "spike_threshold": -15.0,
+    "nsteps_block": 5000,
+    "overwrite_output_dir": true
+  },
+  "conditions": {
+    "celsius": 34.0,
+    "v_init": -64
+  },
+  "inputs": {
+    "rgc_spikes": {
+      "input_type": "spikes",
+      "module": "h5",
+      "input_file": "optimization/synaptic/fixture/spikes.h5",
+      "node_set": "rgc"
+    }
+  },
+  "output": {
+    "output_dir": "build",
+    "overwrite_output_dir": true,
+    "spikes_file": "unused_build_spikes.h5"
+  }
+}

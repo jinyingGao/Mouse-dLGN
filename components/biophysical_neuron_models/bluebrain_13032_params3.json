@@ -1,0 +1,195 @@
+{
+  "passive": [
+    {
+      "ra": 170,
+      "cm": [
+        {
+          "section": "soma",
+          "cm": 0.7
+        },
+        {
+          "section": "axon",
+          "cm": 0.7
+        },
+        {
+          "section": "dend",
+          "cm": 0.7
+        }
+      ],
+      "e_pas": -79
+    }
+  ],
+  "conditions": [
+    {
+      "celsius": 34.0,
+      "erev": [
+        {
+          "section": "all",
+          "ena": 50.0,
+          "ek": -90.0
+        }
+      ],
+      "v_init": -67.0
+    }
+  ],
+  "genome": [
+    {
+      "section": "soma",
+      "name": "g_pas",
+      "value": 9.666134015103345e-05,
+      "mechanism": ""
+    },
+    {
+      "section": "dend",
+      "name": "g_pas",
+      "value": 8.928779101407278e-05,
+      "mechanism": ""
+    },
+    {
+      "section": "axon",
+      "name": "g_pas",
+      "value": 7.75978534059213e-05,
+      "mechanism": ""
+    },
+    {
+      "section": "soma",
+      "name": "pcabar_TC_iT_Des98",
+      "value": 1.9258332797277062e-05,
+      "mechanism": "TC_iT_Des98"
+    },
+    {
+      "section": "dend",
+      "name": "pcabar_TC_iT_Des98",
+      "value": 7.792175307750006e-05,
+      "mechanism": "TC_iT_Des98"
+    },
+    {
+      "section": "soma",
+      "name": "gh_max_TC_ih_Bud97",
+      "value": 0.0004279532325081516,
+      "mechanism": "TC_ih_Bud97"
+    },
+    {
+      "section": "dend",
+      "name": "gh_max_TC_ih_Bud97",
+      "value": 8.677962683228649e-05,
+      "mechanism": "TC_ih_Bud97"
+    },
+    {
+      "section": "soma",
+      "name": "gNap_Et2bar_TC_Nap_Et2",
+      "value": 8.990171627621543e-07,
+      "mechanism": "TC_Nap_Et2"
+    },
+    {
+      "section": "dend",
+      "name": "gNap_Et2bar_TC_Nap_Et2",
+      "value": 6.29742369729605e-05,
+      "mechanism": "TC_Nap_Et2"
+    },
+    {
+      "section": "soma",
+      "name": "gk_max_TC_iA",
+      "value": 0.027995517474192922,
+      "mechanism": "TC_iA"
+    },
+    {
+      "section": "dend",
+      "name": "gk_max_TC_iA",
+      "value": 0.00027827827994752975,
+      "mechanism": "TC_iA"
+    },
+    {
+      "section": "soma",
+      "name": "gk_max_TC_HH",
+      "value": 0.10623965946232175,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "dend",
+      "name": "gk_max_TC_HH",
+      "value": 0.17505382397482,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "axon",
+      "name": "gk_max_TC_HH",
+      "value": 0.0873641307614588,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "soma",
+      "name": "gna_max_TC_HH",
+      "value": 0.04837315559110291,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "dend",
+      "name": "gna_max_TC_HH",
+      "value": 0.1343294408176401,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "axon",
+      "name": "gna_max_TC_HH",
+      "value": 0.022975183609870282,
+      "mechanism": "TC_HH"
+    },
+    {
+      "section": "soma",
+      "name": "pcabar_TC_iL",
+      "value": 0.0007027723072932696,
+      "mechanism": "TC_iL"
+    },
+    {
+      "section": "dend",
+      "name": "pcabar_TC_iL",
+      "value": 0.0009959878190648475,
+      "mechanism": "TC_iL"
+    },
+    {
+      "section": "soma",
+      "name": "gSK_E2bar_SK_E2",
+      "value": 5.1198632242918846e-05,
+      "mechanism": "SK_E2"
+    },
+    {
+      "section": "dend",
+      "name": "gSK_E2bar_SK_E2",
+      "value": 0.0005836405260056026,
+      "mechanism": "SK_E2"
+    },
+    {
+      "section": "soma",
+      "name": "taur_TC_cad",
+      "value": 4.329510512496116,
+      "mechanism": "TC_cad"
+    },
+    {
+      "section": "dend",
+      "name": "taur_TC_cad",
+      "value": 0.023901862195618573,
+      "mechanism": "TC_cad"
+    },
+    {
+      "section": "soma",
+      "name": "gamma_TC_cad",
+      "value": 0.015754119096609037,
+      "mechanism": "TC_cad"
+    },
+    {
+      "section": "dend",
+      "name": "gamma_TC_cad",
+      "value": 0.036216939740062876,
+      "mechanism": "TC_cad"
+    }
+  ],
+  "fitting": [
+    {
+      "junction_potential": -14.0,
+      "sweeps": [
+        31
+      ]
+    }
+  ]
+}

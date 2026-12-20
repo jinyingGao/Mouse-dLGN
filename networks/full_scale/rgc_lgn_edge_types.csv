@@ -1,0 +1,10 @@
+edge_type_id target_query source_query target_sections model_template weight_sigma dynamics_params delay syn_weight weight_function target_distance
+100 node_type_id=='1000' * ['basal','apical'] exp2syn nan AMPA_ExcToExc.json 1.0 0.004591599240110955 frozen_rgc [0.0,50.0]
+101 node_type_id=='1100' * ['basal','apical'] exp2syn nan AMPA_ExcToExc.json 1.0 0.006428238936155336 frozen_rgc [0.0,50.0]
+102 node_type_id=='1200' * ['basal','apical'] exp2syn nan AMPA_ExcToExc.json 1.0 0.006821804585307704 frozen_rgc [0.0,50.0]
+103 node_type_id=='2000' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.00045900000000000004 frozen_rgc [0.0,200.0]
+104 node_type_id=='2100' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.00043 frozen_rgc [0.0,200.0]
+105 node_type_id=='2200' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.0009 frozen_rgc [0.0,200.0]
+106 node_type_id=='2300' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.00039600000000000003 frozen_rgc [0.0,200.0]
+107 node_type_id=='2400' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.00033600000000000004 frozen_rgc [0.0,200.0]
+108 node_type_id=='2500' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.000513 frozen_rgc [0.0,200.0]

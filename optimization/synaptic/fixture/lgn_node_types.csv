@@ -1,0 +1,10 @@
+node_type_id model_template model_processing model_type ei morphology dynamics_params pop_name population
+1000 ctdb:Biophys1.hoc aibs_perisomatic biophysical e 13032018P26-33KO1.CNG.swc bluebrain_13032_params3.json relaycell lgn
+1100 ctdb:Biophys1.hoc aibs_perisomatic biophysical e 14032018P26-33WT1.CNG.swc bluebrain_14032_params9.json relaycell lgn
+1200 ctdb:Biophys1.hoc aibs_perisomatic biophysical e 08022018P26-33WT2.CNG.swc bluebrain_08022_params0.json relaycell lgn
+2000 ctdb:Biophys1.hoc aibs_perisomatic biophysical i Morf-default.CNG.swc IN_P1.json interneuron lgn
+2100 ctdb:Biophys1.hoc aibs_perisomatic biophysical i Morf-smaller.CNG.swc IN_P1.json interneuron lgn
+2200 ctdb:Biophys1.hoc aibs_perisomatic biophysical i Morf-bigger.CNG.swc IN_P1.json interneuron lgn
+2300 ctdb:Biophys1.hoc aibs_perisomatic biophysical i Morf-default.CNG.swc IN_P2.json interneuron lgn
+2400 ctdb:Biophys1.hoc aibs_perisomatic biophysical i Morf-smaller.CNG.swc IN_P2.json interneuron lgn
+2500 ctdb:Biophys1.hoc aibs_perisomatic biophysical i Morf-bigger.CNG.swc IN_P2.json interneuron lgn

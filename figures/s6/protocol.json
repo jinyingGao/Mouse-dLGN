@@ -1,0 +1,263 @@
+[
+  {
+    "configuration": "rc_14032",
+    "threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.11162109375000001
+    },
+    "twice_threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.22324218750000002
+    },
+    "sham_onset": 10200.000000009424,
+    "pulses": [
+      [
+        -80,
+        "target80mV",
+        10200.000000009424
+      ],
+      [
+        -90,
+        "target90mV",
+        10200.000000009424
+      ],
+      [
+        -100,
+        "target100mV",
+        10200.000000009424
+      ]
+    ]
+  },
+  {
+    "configuration": "rc_13032",
+    "threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.09941406250000001
+    },
+    "twice_threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.19882812500000002
+    },
+    "sham_onset": 10200.000000009424,
+    "pulses": [
+      [
+        -80,
+        "target80mV",
+        10200.000000009424
+      ],
+      [
+        -90,
+        "target90mV",
+        10200.000000009424
+      ],
+      [
+        -100,
+        "target100mV",
+        10200.000000009424
+      ]
+    ]
+  },
+  {
+    "configuration": "rc_08022",
+    "threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.08447265625
+    },
+    "twice_threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.1689453125
+    },
+    "sham_onset": 10200.000000009424,
+    "pulses": [
+      [
+        -80,
+        "target80mV",
+        10200.000000009424
+      ],
+      [
+        -90,
+        "target90mV",
+        10200.000000009424
+      ],
+      [
+        -100,
+        "target100mV",
+        10200.000000009424
+      ]
+    ]
+  },
+  {
+    "configuration": "in_P1_default",
+    "threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.04355468750000001
+    },
+    "twice_threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.08710937500000002
+    },
+    "sham_onset": 10200.000000009424,
+    "pulses": [
+      [
+        -80,
+        "target80mV",
+        10200.000000009424
+      ],
+      [
+        -90,
+        "target90mV",
+        10200.000000009424
+      ],
+      [
+        -100,
+        "target100mV",
+        10200.000000009424
+      ]
+    ]
+  },
+  {
+    "configuration": "in_P1_smaller",
+    "threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.03378906250000001
+    },
+    "twice_threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.06757812500000002
+    },
+    "sham_onset": 10200.000000009424,
+    "pulses": [
+      [
+        -80,
+        "target80mV",
+        10200.000000009424
+      ],
+      [
+        -90,
+        "target90mV",
+        10200.000000009424
+      ],
+      [
+        -100,
+        "target100mV",
+        10200.000000009424
+      ]
+    ]
+  },
+  {
+    "configuration": "in_P1_bigger",
+    "threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.06386718749999999
+    },
+    "twice_threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.12773437499999998
+    },
+    "sham_onset": 10200.000000009424,
+    "pulses": [
+      [
+        -80,
+        "target80mV",
+        10200.000000009424
+      ],
+      [
+        -90,
+        "target90mV",
+        10200.000000009424
+      ],
+      [
+        -100,
+        "target100mV",
+        10200.000000009424
+      ]
+    ]
+  },
+  {
+    "configuration": "in_P2_default",
+    "threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.025097656250000003
+    },
+    "twice_threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.050195312500000006
+    },
+    "sham_onset": 10200.000000009424,
+    "pulses": [
+      [
+        -80,
+        "target80mV",
+        10200.000000009424
+      ],
+      [
+        -90,
+        "target90mV",
+        10200.000000009424
+      ],
+      [
+        -100,
+        "target100mV",
+        10200.000000009424
+      ]
+    ]
+  },
+  {
+    "configuration": "in_P2_smaller",
+    "threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.018847656250000004
+    },
+    "twice_threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.03769531250000001
+    },
+    "sham_onset": 10200.000000009424,
+    "pulses": [
+      [
+        -80,
+        "target80mV",
+        10200.000000009424
+      ],
+      [
+        -90,
+        "target90mV",
+        10200.000000009424
+      ],
+      [
+        -100,
+        "target100mV",
+        10200.000000009424
+      ]
+    ]
+  },
+  {
+    "configuration": "in_P2_bigger",
+    "threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.0322265625
+    },
+    "twice_threshold": {
+      "onset_ms": 5200.0,
+      "current_nA": 0.064453125
+    },
+    "sham_onset": 10200.000000009424,
+    "pulses": [
+      [
+        -80,
+        "target80mV",
+        10200.000000009424
+      ],
+      [
+        -90,
+        "target90mV",
+        10200.000000009424
+      ],
+      [
+        -100,
+        "target100mV",
+        10200.000000009424
+      ]
+    ]
+  }
+]

@@ -1,0 +1,109 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=17.5mm,vmargin=18mm,footskip=10mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,xcolor,booktabs,tabularx,array,makecell,pdflscape,caption}
+\DeclareCaptionLabelFormat{supplementtable}{#2 Table}
+\captionsetup[table]{labelformat=supplementtable,labelfont=bf,font=normalsize,labelsep=period,justification=raggedright,singlelinecheck=false,skip=6pt}
+\captionsetup[table]{font=small,textfont=bf,position=top,skip=5pt}
+\newcommand{\sibody}[1]{\fontsize{8.5}{10}\selectfont
+  \setlength{\heavyrulewidth}{.8pt}\setlength{\lightrulewidth}{.45pt}
+  \renewcommand{\arraystretch}{#1}}
+\newcommand{\sinote}{\fontsize{8}{9.5}\selectfont\raggedright}
+\newcommand{\sinotegap}{\par\vspace{5pt}}
+\newcommand{\widepage}{\clearpage\begin{landscape}\thispagestyle{empty}}
+\newcommand{\closewide}{\par\vfill{\centering\small\thepage\par}\end{landscape}}
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\pagestyle{empty}
+\newcommand{\nr}{\textemdash}
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+\begin{document}
+\widepage
+\hypertarget{t2}{}\renewcommand{\thetable}{S2}
+\captionof{table}{Electrophysiological properties of the dLGN model configurations and experimental reference values.}
+\begingroup\sinote
+Each model row represents one relay cell (RC) or interneuron (IN) configuration. Experimental values summarize groups or individual cells from the cited studies. We matched stimulation protocols and measurement definitions where possible.
+\par\medskip
+\begingroup
+\sibody{1.26}
+\setlength{\tabcolsep}{2.5pt}
+
+\begin{tabularx}{\linewidth}{@{}p{31mm}*{9}{Y}@{}}
+\toprule
+\textbf{Model / reference} &
+\makecell{\textbf{RMP}\\(mV)} &
+\makecell{\textbf{$R_{\mathrm{in}}$}\\(M$\Omega$)} &
+\makecell{\textbf{$\tau$}\\(ms)} &
+\makecell{\textbf{Firing gain}\\(Hz/nA)} &
+\makecell{\textbf{AP amplitude}\\(mV)} &
+\makecell{\textbf{AP half width}\\(ms)} &
+\makecell{\textbf{AHP depth}\\(mV)} &
+\textbf{SAi} & \textbf{CV$_{\mathrm{ISI}}$} \\
+\midrule
+@ROW@
+@ROW@
+@ROW@
+\addlinespace[1mm]
+\makecell[l]{\textbf{RC experimental}\\\textbf{reference}} & \makecell{$-67\pm4$\\SD\cite{wijesinghe2013noise}} & \makecell{$84\pm5$\\SD\cite{wijesinghe2013noise}} & \makecell{$26.49\pm5.17$\\SD\cite{vanhook2020temperature}} & \makecell{$569.4\pm71.6$\\SEM$^{*}$\cite{vanhook2020temperature}} & \nr & \nr & \nr & \makecell{$0.2016\pm0.0374$\\SEM$^{*}$\cite{vanhook2020temperature}} & \makecell{$0.4571\pm0.0753$\\SEM$^{*}$\cite{vanhook2020temperature}} \\
+\addlinespace[5pt]
+@ROW@
+@ROW@
+@ROW@
+@ROW@
+@ROW@
+@ROW@
+\addlinespace[1mm]
+\makecell[l]{\textbf{IN experimental}\\\textbf{reference}} & \makecell{S: $-62.36\pm0.57$\\L: $-64.88\pm0.66$\\SEM\cite{leist2016two}} & \makecell{$644.94\pm165.52$\\SD\cite{masterson2025binocular}} & \makecell{S: $26.96\pm1.04$\\L: $43.76\pm2.20$\\SEM\cite{leist2016two}} & \makecell{IN1: $\approx800$\\IN2: $\approx389$\\$\dagger$\cite{halnes2011multi}} & \nr & \nr & \nr & \makecell{IN1: $\approx0.33$\\IN2: $\approx0.31$\\$\dagger$\cite{halnes2011multi}} & \makecell{IN1: $\approx0.41$\\IN2: $\approx0.58$\\$\dagger$\cite{halnes2011multi}} \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\sinotegap
+\textbf{Measurements.} RMP denotes resting membrane potential, $R_{\mathrm{in}}$ input resistance, $\tau$ membrane time constant, AP action potential, AHP afterhyperpolarization, SAi spike adaptation index, and CV$_{\mathrm{ISI}}$ the coefficient of variation of interspike intervals.
+
+\textbf{Passive properties.} We averaged the membrane potential over the final 500~ms of stable rest without current injection. To estimate the membrane time constant, we fitted a single exponential to the response to a $-20$~pA step. The fitting window began 0.5~ms after onset and ended at 90\% of peak hyperpolarization, with a maximum duration of 100~ms. For relay cells, we calculated input resistance from changes in voltage and current 8--10~ms into a $-5$~mV voltage-clamp step from $-70$~mV. For interneurons, we used the steady-state voltage response to a $-20$~pA step. The relay cell voltage-clamp protocol followed Wijesinghe et al.~\cite{wijesinghe2013noise}. To estimate the membrane time constant, Van Hook~\cite{vanhook2020temperature} used a single exponential fit to a $-20$~pA response, whereas Leist et al.~\cite{leist2016two} allowed single or double exponential fits.
+
+\textbf{Spike waveform.} We analyzed the single spike evoked in the first second of a 1,350-ms step at threshold current. We used eFEL to calculate amplitude and half-width with an onset criterion of 20~mV/ms. Afterhyperpolarization depth was measured from the mean voltage at 800 to 1,000~ms after stimulus onset to the first local minimum within 20~ms of the action potential peak.
+
+\textbf{Adaptation and firing gain.} Adaptation was measured using 320~pA steps lasting 500~ms in relay cells and 70~pA steps lasting 900~ms in interneurons. We divided the mean of the first three interspike intervals by the mean of the last three to calculate SAi (at least six intervals). For CV$_{\mathrm{ISI}}$, we divided the sample standard deviation of all intervals by their mean (at least three intervals). CV$_{\mathrm{ISI}}$ quantifies interval variability within a single response. Firing gain was calculated as the slope of firing rate against injected current, using 200 to 400~pA in increments of 40~pA for relay cells and currents eliciting 2 to 15 spikes during 900~ms steps for interneurons.
+
+\textbf{Simulation conditions.} We ran simulations at 34$^{\circ}$C with two exceptions. We measured relay cell responses under voltage clamp at 32$^{\circ}$C and interneuron adaptation and firing gain at 36$^{\circ}$C. Integration steps were 0.025~ms for current clamp and 0.005~ms for voltage clamp.
+
+\textbf{Experimental references and notation.} Relay cell references are from Wijesinghe et al.~\cite{wijesinghe2013noise} (RMP, $R_{\mathrm{in}}$) and Van Hook~\cite{vanhook2020temperature} ($\tau$, firing gain, SAi, CV$_{\mathrm{ISI}}$). Interneuron references are from Leist et al.~\cite{leist2016two} (RMP, $\tau$), Masterson et al.~\cite{masterson2025binocular} ($R_{\mathrm{in}}$), and Halnes et al.~\cite{halnes2011multi} (firing gain, SAi, CV$_{\mathrm{ISI}}$).
+
+An asterisk marks values recalculated from recordings of seven cells under warmed conditions in Van Hook~\cite{vanhook2020temperature}. A dagger marks estimates from the experimental IN1 and IN2 traces in Fig.~2 and data points in Fig.~5 of Halnes et al.~\cite{halnes2011multi}. S and L denote the small and large interneuron groups in Leist et al.~\cite{leist2016two}. Experimental variability retains the SD or SEM reported in the source study. Dashes indicate unavailable experimental reference values. NA indicates insufficient spikes under the specified stimulation protocol to calculate the metric. The P1 bigger configuration produced one spike during the 70~pA, 900~ms stimulus.
+\par\endgroup
+\closewide
+\begin{thebibliography}{9}
+\bibitem[3]{wijesinghe2013noise}
+Rajiv Wijesinghe, Samuel~G Solomon, and Aaron~J Camp.
+\newblock Noise normalizes firing output of mouse lateral geniculate nucleus
+  neurons.
+\newblock {\em PLOS ONE}, 8(2):e57961, 2013.
+
+\bibitem[4]{vanhook2020temperature}
+Matthew~J. Van~Hook.
+\newblock Temperature effects on synaptic transmission and neuronal function in
+  the visual thalamus.
+\newblock {\em PLOS ONE}, 15:e0232451, 2020.
+
+\bibitem[5]{leist2016two}
+Michael Leist, Maia Datunashvilli, Tatyana Kanyshkova, Mehrnoush Zobeiri, Ania
+  Aissaoui, Manuela Cerina, Maria~Novella Romanelli, Hans-Christian Pape, and
+  Thomas Budde.
+\newblock Two types of interneurons in the mouse lateral geniculate nucleus are
+  characterized by different h-current density.
+\newblock {\em Scientific Reports}, 6(1):24904, 2016.
+
+\bibitem[6]{masterson2025binocular}
+Sean~P. Masterson, G.~Govindaiah, William Guido, and Martha~E. Bickford.
+\newblock Cell-type specific binocular interactions in mouse visual thalamus.
+\newblock {\em iScience}, 28:112956, 2025.
+
+\bibitem[7]{halnes2011multi}
+Geir Halnes, Sigita Augustinaite, Paul Heggelund, Gaute~T Einevoll, and Michele
+  Migliore.
+\newblock A multi-compartment model for interneurons in the dorsal lateral
+  geniculate nucleus.
+\newblock {\em PLOS Computational Biology}, 7(9):e1002160, 2011.
+
+\end{thebibliography}
+\end{document}

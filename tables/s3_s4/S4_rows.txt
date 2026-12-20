@@ -1,0 +1,4 @@
+IN dendrite $\rightarrow$ RC
+IN axon $\rightarrow$ RC
+IN dendrite $\rightarrow$ IN
+IN axon $\rightarrow$ IN

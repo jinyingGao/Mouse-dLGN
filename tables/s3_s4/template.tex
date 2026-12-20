@@ -1,0 +1,77 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[hmargin=17.5mm,vmargin=18mm,footskip=10mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,xcolor,booktabs,tabularx,array,makecell,pdflscape,caption}
+\DeclareCaptionLabelFormat{supplementtable}{#2 Table}
+\captionsetup[table]{labelformat=supplementtable,labelfont=bf,font=normalsize,labelsep=period,justification=raggedright,singlelinecheck=false,skip=6pt}
+\captionsetup[table]{font=small,textfont=bf,position=top,skip=5pt}
+\newcommand{\sibody}[1]{\fontsize{8.5}{10}\selectfont
+  \setlength{\heavyrulewidth}{.8pt}\setlength{\lightrulewidth}{.45pt}
+  \renewcommand{\arraystretch}{#1}}
+\newcommand{\sinote}{\fontsize{8}{9.5}\selectfont\raggedright}
+\newcommand{\sinotegap}{\par\vspace{5pt}}
+\newcommand{\widepage}{\clearpage\begin{landscape}\thispagestyle{empty}}
+\newcommand{\closewide}{\par\vfill{\centering\small\thepage\par}\end{landscape}}
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\pagestyle{empty}
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+\begin{document}
+\widepage
+\begingroup
+\centering
+\hypertarget{t3}{}\renewcommand{\thetable}{S3}
+\captionof{table}{Retinogeniculate convergence and divergence.}
+\label{tab:retinogeniculate_s4}
+\sibody{1.32}\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\linewidth}{@{}p{85mm}YY@{}}
+\toprule
+\textbf{Measure} & \textbf{RC} & \textbf{IN} \\
+\midrule
+@ROW@
+@ROW@
+@ROW@
+@ROW@
+\bottomrule
+\end{tabularx}
+\sinotegap
+\begingroup\sinote
+\textbf{Summary statistics.} Values are medians [25th, 75th percentiles] for the network of 31,000 relay cells (RCs), 3,096 interneurons (INs) and 43,016 RGCs. Columns distinguish RCs and INs as postsynaptic targets. Distinct cell counts include each connected partner once. Contact counts include all synapses between each pair. Per-RGC statistics include cells with no connections to the corresponding target population.
+\par\endgroup
+\par\endgroup
+
+\par\vspace{6mm}
+\begingroup
+\centering
+\hypertarget{t4}{}\renewcommand{\thetable}{S4}
+\captionof{table}{Parameters of distance-dependent local inhibitory connectivity.}
+\label{tab:inhibitory_gaussian_s5}
+\sibody{1.32}\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\linewidth}{@{}p{85mm}YY@{}}
+\toprule
+\textbf{Connection} & $\boldsymbol{A}$ & $\boldsymbol{\sigma}$ ($\mu$m) \\
+\midrule
+@ROW@
+@ROW@
+@ROW@
+@ROW@
+\bottomrule
+\end{tabularx}
+\sinotegap
+\begin{minipage}{\linewidth}
+\sinote
+\textbf{Connection rule.} For distinct neurons, $P(r)=A\exp[-(r/\sigma)^2]$, where $r$ is the three-dimensional intersomatic distance in $\mu$m. We manually adjusted connection amplitudes using the inhibitory output counts reported by Morgan and Lichtman~\cite{morgan2020individual} as a reference. We specified the spatial scale $\sigma$ for each pathway. The table reports the effective amplitude $A$ to six decimal places.
+\end{minipage}
+\par\endgroup
+
+\par\vspace{6mm}
+\end{landscape}
+\begin{thebibliography}{1}
+
+\bibitem{morgan2020individual}
+Josh~L. Morgan and Jeff~W. Lichtman.
+\newblock An individual interneuron participates in many kinds of inhibition
+  and innervates much of the mouse visual thalamus.
+\newblock {\em Neuron}, 106(3):468--481.e2, 2020.
+
+\end{thebibliography}
+\end{document}

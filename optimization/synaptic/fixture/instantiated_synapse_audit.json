@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "RGC": 900731,
+    "IN_to_IN": 256035,
+    "IN_to_RC": 19426
+  },
+  "weight_sha256": "1f75f66de6b0891bb014b751443129672dcf5a83710aa5a84ad024a73fa4d03b",
+  "weight_rule_seed": "20261108 + original edge row + pathway offset",
+  "historical_weight_draws_reproduced": false
+}

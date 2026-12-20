@@ -1,0 +1,10 @@
+edge_type_id target_query source_query target_sections model_template weight_sigma dynamics_params delay syn_weight weight_function target_distance
+100 node_type_id=='1000' * ['basal','apical'] exp2syn nan AMPA_ExcToExc.json 1.0 0.0035 DirectionRule_others [0.0,50.0]
+101 node_type_id=='1100' * ['basal','apical'] exp2syn nan AMPA_ExcToExc.json 1.0 0.0049 DirectionRule_others [0.0,50.0]
+102 node_type_id=='1200' * ['basal','apical'] exp2syn nan AMPA_ExcToExc.json 1.0 0.0052 DirectionRule_others [0.0,50.0]
+103 node_type_id=='2000' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.00051 DirectionRule_others [0.0,200.0]
+104 node_type_id=='2100' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.00043 DirectionRule_others [0.0,200.0]
+105 node_type_id=='2200' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.00075 DirectionRule_others [0.0,200.0]
+106 node_type_id=='2300' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.00044 DirectionRule_others [0.0,200.0]
+107 node_type_id=='2400' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.00042 DirectionRule_others [0.0,200.0]
+108 node_type_id=='2500' * ['basal'] exp2syn nan AMPA_ExcToInh.json 1.0 0.00057 DirectionRule_others [0.0,200.0]
