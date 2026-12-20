@@ -12,11 +12,6 @@ from matplotlib.backends.backend_pdf import PdfPages
 
 parser = argparse.ArgumentParser(description="Render the four pages of S1.")
 parser.add_argument("folder", type=Path)
-parser.add_argument(
-    "--preferred",
-    action="store_true",
-    help="Use class-specific frequencies for DSI as well as OSI",
-)
 parser.add_argument("--counts", type=Path, default=DATA / "counts.npz")
 args = parser.parse_args()
 folder = args.folder
@@ -136,8 +131,7 @@ spatial = [Image.open(DATA / f"{n}.png") for n in names]
 values = {}
 for n in names:
     for k in ["OSI", "DSI"]:
-        key = "DSI_preferred" if args.preferred and k == "DSI" else k
-        values[n, k] = result.loc[result.model == n, key].values
+        values[n, k] = result.loc[result.model == n, k].values
 limit = max(0.45, np.ceil(max(map(max, values.values())) * 40) / 40)
 print("axis limit", limit, flush=True)
 with PdfPages(folder / "FigS1_grouped_4p.pdf") as pdf:

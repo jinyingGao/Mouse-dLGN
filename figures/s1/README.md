@@ -2,30 +2,26 @@
 
 See [Baden et al. (2016) data sources and processing](../../third_party/Baden.md).
 
-Run from the repository root. Use separate output directories.
+Run from the repository root.
 
 ```bash
-python -m figures.s1.plot results/s1_archive
-python -m figures.s1.plot results/s1_preferred --preferred
+python -m figures.s1.plot results/s1
 ```
 
-Both runs write a four-page PDF, individual page exports and indices.csv.
+The script writes a four-page PDF, individual page exports and indices.csv.
 Spatial maps, temporal filter paths and the stimulus strip are archived
 illustrations. chirp.npz contains trial 0 events for 20 units per class.
 The separate grating test population has 100 cells per class.
 
-The archived figure uses class-specific OSI frequencies and a fixed 4 Hz,
-0.08 cycles/degree for DSI. The default analysis follows the archived
-[trial selection](analyze.py) for each class and direction.
-The preferred option uses all five input trials and
-the same frequency pair for both indices (4 or 10 Hz for sustained or
-transient cells and 0.08, 0.12 or 0.14 cycles/degree for large, medium or
-small cells). Both calculations follow Figure 2C by averaging positive
-trial counts per direction, using zero for a direction with no spikes.
+For OSI, sustained and transient classes use 4 and 10 Hz, respectively.
+Large, medium and small classes use 0.08, 0.12 and 0.14 cycles per degree,
+respectively. The `tf` and `sf` columns in `indices.csv` give these OSI
+frequencies. DSI uses 4 Hz and 0.08 cycles per degree for all classes.
 
-The output columns tf and sf describe the preferred frequencies. DSI
-is the archive value and DSI_preferred is the comparison value.
-The archived indices are checked against reference.csv.
+For each direction, the analysis averages positive counts across five
+trials and assigns zero when all counts are zero. To reproduce the archived
+DSI for ON_Large_S_Uniform at 270 degrees, it uses trials 0, 2, 3 and 4.
+The script checks both indices against `reference.csv` for all 5,400 cells.
 
 To extract counts again from the 240 original grating exports, run
 

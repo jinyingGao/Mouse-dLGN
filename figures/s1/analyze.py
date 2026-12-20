@@ -1,4 +1,4 @@
-"""Recalculate the archived S1 indices and compare class-specific frequencies."""
+"""Recalculate and verify the indices plotted in S1 Fig."""
 
 from pathlib import Path
 import numpy as np
@@ -42,13 +42,9 @@ def calculate(path=DATA / "counts.npz"):
                 sf=[0.08, 0.12, 0.14][j],
                 OSI=index((r[:4] + r[4:]) / 2),
                 DSI=index(archive),
-                DSI_preferred=index(r),
             )
         )
     result = pd.concat(rows).sort_index()
-    for k in ["OSI", "DSI", "DSI_preferred"]:
-        diff = abs(result[k] - ref[k.split("_")[0]])
-        print(k, diff.max(), (diff > 1e-12).sum(), result.model[diff > 1e-12].nunique())
     np.testing.assert_allclose(
         result[["OSI", "DSI"]], ref[["OSI", "DSI"]], atol=1e-12, rtol=0
     )
